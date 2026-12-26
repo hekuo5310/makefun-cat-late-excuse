@@ -1,5 +1,5 @@
-// Hostage, Your Honor — entry for u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb.
-// Cat-on-lap law, cited with photographic evidence.
+// Hostage, Your Honor — submission for u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb.
+// Cat-on-lap law, supported by photographic evidence.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
